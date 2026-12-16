@@ -16,7 +16,7 @@
     "pacote": "^22.0.0"
   },
   "devDependencies": {
-    "@js-soft/license-check": "1.0.17",
+    "@js-soft/license-check": "1.0.18",
     "prettier": "3.10.2"
   },
   "publishConfig": {
